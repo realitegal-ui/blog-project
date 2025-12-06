@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+
+<section> 
+<h1>{{ post.title }}</h1>
+<h4>by {{ post.author }}</h4>
+<h4> Created on: {{ post.date_created }}</h4>
+<p>{{ post.body }}</p>
+</section>
+
+
+{% endblock content %}
